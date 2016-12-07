@@ -1,2 +1,2 @@
-开始使用
-- 路由跳转
+[Getting Started]()
+- Choice one way
