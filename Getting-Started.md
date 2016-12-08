@@ -154,7 +154,7 @@ XF_AutoAssemblyModule_Fast
 	@end
 ```
 
-* ##### 使用URL组件方式（推荐）
+* ##### 使用URL组件方式（推荐，教程也是基于这种方式）
 
 	使用URL组件方式，要先注册：
 	
@@ -190,3 +190,25 @@ XF_AutoAssemblyModule_Fast
 	}
 	@end
 ```
+
+
+
+#### 4、在主窗口上显示
+乐高支持在主窗口显示一个根组件：
+
+```objc
+#import "XFLegoVIPER.h" // 1.导入头文件
+
+// 在应用加载完成方法调用：
+- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
+	self.window = [[UIWindow alloc] initWithFrame:[[UIScreen mainScreen] bounds]];
+	
+	// Other Code
+	// 2.注册组件...
+	
+	// 3.根据URL显示组件在主窗口
+    XF_ShowURLComponent2Window_Fast(@"bdj://indexTab")
+	return YES;
+}
+```
+
