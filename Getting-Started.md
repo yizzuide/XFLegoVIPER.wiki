@@ -133,11 +133,11 @@ XF_AutoAssemblyModule_Fast
 @end
 ```
 
-#### 3、选择一种喜欢的模块跳转方式
+#### 3、选择一种喜欢的组件跳转方式
 
-* ##### 使用模块名方式
+* ##### 使用组件名方式
 
-	*只要符合模块的命名规范，就可以使用下面的方式：*
+	*只要符合组件的命名规范，就可以使用下面的方式：*
 	
 ```objc
 	#import "BDJPostRouting.h"
@@ -147,10 +147,10 @@ XF_AutoAssemblyModule_Fast
 	// 组装模块
 	XF_AutoAssemblyModule_Fast
 
-	// 跳转模块
+	// 跳转组件
 	- (void)transition2PostComment
 	{
-		// 由于是模块名，所以首字母要大写！！
+		// 由于是组件名，所以首字母要大写！！
 	    XF_PUSH_Component_Fast(@"PostComment")
 	}
 	@end
