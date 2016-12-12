@@ -1,6 +1,9 @@
+# Getting Started
+
 Welcome to XFLegoVIPER!
 
 This is a guide to help developers get up to speed with XFLegoVIPER. It is geared primarily towards anyone who is know VIPER design pattren.
+XFLegoVIPER is based on a modular, and partially support URL route architecture, allowing route a VIPER module as well as ViewController.
 
 > **注意**：XFLegoVIPER框架的中文名为`乐高`。
 
@@ -116,7 +119,7 @@ This is a guide to help developers get up to speed with XFLegoVIPER. It is geare
 
 #### 2、快速组装一个模块
 
-乐高框架目标是快速编写基于VIPER设计模式的代码，所以在名层头文件都提供了常用功能的宏，至今为止最快的组装模块方式：
+*乐高框架目标是快速编写基于VIPER设计模式的代码，所以在名层头文件都提供了常用功能的宏，下面的宏是至今最快的模块组装方式：*
 
 ```objc
 
@@ -134,10 +137,9 @@ XF_AutoAssemblyModule_Fast
 
 * ##### 使用模块名方式
 
-	只要符合模块的命名规范，就可以使用下面的方式：
-
-```objc
+	*只要符合模块的命名规范，就可以使用下面的方式：*
 	
+```objc
 	#import "BDJPostRouting.h"
 	
 	@implementation BDJPostRouting
@@ -155,26 +157,26 @@ XF_AutoAssemblyModule_Fast
 ```
 
 * ##### 使用URL组件方式（推荐，教程也是基于这种方式）
-
-	使用URL组件方式，要先注册：
 	
-	```objc
+	*使用URL组件方式，要先注册：*
+	
+```objc
 	- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
     	// 这些注册的URL协议名可自定义(如：abc://),它的后面路径名为组件名（组件名是模块名和控制器名的统称）
-    	[XFURLRoute initURLGroup:@[
-                                 @"bdj://indexTab", // Tab主UI框架页
-                                 @"bdj://essence/post", // 帖子
-                                 @"bdj://essence/post/postComment", // 帖子评论
-                                 ]];
-    
-    // other code
-    	return YES;
-	}
-	```
+	    	[XFURLRoute initURLGroup:@[
+	                                 @"bdj://indexTab", // Tab主UI框架页
+	                                 @"bdj://essence/post", // 帖子
+	                                 @"bdj://essence/post/postComment", // 帖子评论
+	                                 ]];
+	    
+	    // other code...
+	    	return YES;
+		}
+```
+
+*然后在路由中跳转：*
 	
-	然后在路由中跳转：
-	
-	```objc
+```objc
 	#import "BDJPostRouting.h"
 	
 	@implementation BDJPostRouting
@@ -194,7 +196,7 @@ XF_AutoAssemblyModule_Fast
 
 
 #### 4、在主窗口上显示
-乐高支持在主窗口显示一个根组件：
+*乐高支持在主窗口显示一个根组件，根组件也要提前注册才能使用：*
 
 ```objc
 #import "XFLegoVIPER.h" // 1.导入头文件
