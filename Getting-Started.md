@@ -117,7 +117,7 @@ XFLegoVIPER is based on a modular, and partially support URL route architecture,
 
 #### 2、快速组装一个模块
 
-*乐高框架目标是快速编写基于VIPER设计模式的代码，所以在名层头文件都提供了常用功能的宏，下面的宏是至今最快的模块组装方式：*
+乐高框架目标是快速编写基于VIPER设计模式的代码，所以在名层头文件都提供了常用功能的宏，下面的宏是至今最快的模块组装方式：
 
 ```objc
 
@@ -135,7 +135,7 @@ XF_AutoAssemblyModule_Fast
 
 * ##### 使用组件名方式
 
-	*只要符合组件的命名规范，就可以使用下面的方式：*
+	只要符合组件的命名规范，就可以使用下面的方式：
 	
 ```objc
 	#import "BDJPostRouting.h"
@@ -156,7 +156,7 @@ XF_AutoAssemblyModule_Fast
 
 * ##### 使用URL组件方式（推荐，教程也是基于这种方式）
 	
-	*使用URL组件方式，要先注册：*
+	使用URL组件方式，要先注册：
 	
 ```objc
 	- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
@@ -172,7 +172,7 @@ XF_AutoAssemblyModule_Fast
 		}
 ```
 
-*然后在路由中跳转：*
+然后在路由中跳转：
 	
 ```objc
 	#import "BDJPostRouting.h"
@@ -194,7 +194,7 @@ XF_AutoAssemblyModule_Fast
 
 
 #### 4、在主窗口上显示
-*乐高支持在主窗口显示一个根组件，根组件也要提前注册才能使用：*
+乐高支持在主窗口显示一个根组件，根组件也要提前注册才能使用：
 
 ```objc
 #import "XFLegoVIPER.h" // 1.导入头文件
