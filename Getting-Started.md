@@ -1,5 +1,3 @@
-# Getting Started
-
 Welcome to XFLegoVIPER!
 
 This is a guide to help developers get up to speed with XFLegoVIPER. It is geared primarily towards anyone who is know VIPER design pattren.
