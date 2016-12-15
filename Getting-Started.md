@@ -5,9 +5,9 @@ XFLegoVIPER is based on a modular, and partially support URL route architecture,
 
 > **注意**：XFLegoVIPER框架的中文名为`乐高`。
 
-### 一、我们来构建第一个模块
+### 我们来构建第一个模块
 
-#### 0、从零开始
+#### 从零开始
 
 在开始构建一个模块前，我们先约定好一些规范，这样就可以快速创建一个模块，并可以自动加载到框架的运行容器。
 
@@ -103,7 +103,7 @@ XFLegoVIPER is based on a modular, and partially support URL route architecture,
 		)
 
 
-#### 1、创建当前模块各层
+#### 创建当前模块各层
 
 * ##### 基于乐高框架模板（推荐）
 
@@ -115,7 +115,7 @@ XFLegoVIPER is based on a modular, and partially support URL route architecture,
   
   创建它们的层接口继承自：XFUserInterfacePort、 XFEventHandlerPort 、 XFWireFramePort 、 XFInteractorPort 、 XFDataManagerPort 。
 
-#### 2、快速组装一个模块
+#### 快速组装一个模块
 
 乐高框架目标是快速编写基于VIPER设计模式的代码，所以在名层头文件都提供了常用功能的宏，下面的宏是至今最快的模块组装方式：
 
@@ -131,7 +131,7 @@ XF_AutoAssemblyModule_Fast
 @end
 ```
 
-#### 3、选择一种喜欢的组件跳转方式
+#### 选择一种喜欢的组件跳转方式
 
 * ##### 使用组件名方式
 
@@ -193,7 +193,7 @@ XF_AutoAssemblyModule_Fast
 
 
 
-#### 4、在主窗口上显示
+#### 在主窗口上显示
 乐高支持在主窗口显示一个根组件，根组件也要提前注册才能使用：
 
 ```objc
