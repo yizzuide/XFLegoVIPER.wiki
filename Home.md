@@ -4,4 +4,5 @@ Welcome to the XFLegoVIPER wiki!
 * [Getting Started](https://github.com/yizzuide/XFLegoVIPER/wiki/Getting-Started)
 * [Module Assembly](https://github.com/yizzuide/XFLegoVIPER/wiki/Module-Assembly)
 * [Module Manager](https://github.com/yizzuide/XFLegoVIPER/wiki/Module-Manager)
+* [UI Bus](https://github.com/yizzuide/XFLegoVIPER/wiki/UI-Bus)
 
