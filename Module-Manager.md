@@ -22,7 +22,7 @@ The class `XFRoutingLinkManager` manager the relationships between the modules.
 ```
 
 ## 获得当前模块名
-获得当前模块名在**共享模块**中可以用到，**共享模块**在 [模块组装](https://github.com/yizzuide/XFLegoVIPER/wiki/Module-Assembly#%E7%BB%84%E8%A3%85%E5%85%B1%E4%BA%AB%E6%A8%A1%E5%9D%97) 章节里会详细讲解。获得当前模块名只能在视图层<Activity>、事件层<Presenter>、路由层<Routing>才可以，但在事件层才是最常用的，例如：
+获得当前模块名在**共享模块**中可以用到，**共享模块**在 [Module Assembly](https://github.com/yizzuide/XFLegoVIPER/wiki/Module-Assembly#%E7%BB%84%E8%A3%85%E5%85%B1%E4%BA%AB%E6%A8%A1%E5%9D%97) 章节里会详细讲解。获得当前模块名只能在视图层<Activity>、事件层<Presenter>、路由层<Routing>才可以，但在事件层才是最常用的，例如：
 
 ```objc
 #import "BDJPostPresenter.h"
