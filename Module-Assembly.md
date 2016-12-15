@@ -19,6 +19,7 @@ XF_InjectModuleWith_Act([BDJLoginActivity class],
 
 ```objc
 @implementation BDJLoginRouting
+
 // 组装带导航控制器模块
 XF_InjectModuleWith_Nav([BDJNavgationController class],
 						[BDJLoginActivity class],
@@ -32,7 +33,7 @@ XF_InjectModuleWith_Nav([BDJNavgationController class],
 
 ```objc
 @implementation BDJLoginRouting
-// 组装带导航控制器模块
+
 // 使用字符串符号加载视图
 // xib方式: x-xibName[-activityClass]
 // Storyboard方式: s-storyboardName-controllerIdentifier
