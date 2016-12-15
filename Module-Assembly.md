@@ -87,26 +87,32 @@ XF_AutoAssemblyModuleFromIB(@"x-BDJIndexTabActivity")
 	
 例如多种类型帖子子页面就需要共享模块，它们的业务逻辑都一样（除了需要一个类型的判断），正好就可以根据当前模块名来判断，获取当前模块名详见 [Module Manager](https://github.com/yizzuide/XFLegoVIPER/wiki/Module-Manager#%E8%8E%B7%E5%BE%97%E5%BD%93%E5%89%8D%E6%A8%A1%E5%9D%97%E5%90%8D) 章节。
 	
+* 帖子模块
+
 ```objc
 
-// 能用帖子模块
+// 通用帖子模块
 @implementation BDJPostRouting
 
 XF_AutoAssemblyModule_Fast
 @end
+```
+* 视频帖子模块
 
-
-// 视频帖子模块
-@implementation BDJVideoPostRouting	
-// 使用其它模块组件成份，使当前路由只是这个模块的壳
-XF_AutoAssemblyModuleFromShareModuleName(@"Post")
-@end
-
-// 音频帖子模块
-@implementation BDJVoicePostRouting
+```objc
+@implementation BDJVideoPostRouting
 
 // 使用其它模块组件成份，使当前路由只是这个模块的壳
 XF_AutoAssemblyModuleFromShareModuleName(@"Post")
 @end
 ```
+
+* 音频帖子模块
+
+```objc
+@implementation BDJVoicePostRouting
+
+// 使用其它模块组件成份，使当前路由只是这个模块的壳
+XF_AutoAssemblyModuleFromShareModuleName(@"Post")
+@end
 
