@@ -56,7 +56,7 @@ In this section, we will have much stuff to talk you that include URL Component,
     // 可选开启URL路径验证
     [XFURLRoute enableVerifyURLRoute];
     // 根据URL显示组件
-    XF_ShowURLComponent2Window_Fast(@"BDJ://indexTab")
+    XF_ShowURLComponent2Window_Fast(@"bdj://indexTab")
     return YES;
 }
 
@@ -75,7 +75,7 @@ XF_AutoAssemblyModule_Fast
 // 跳转组件
 - (void)transition2PostComment
 {
-    XF_PUSH_URLComponent_Fast(@"BDJ://essence/post/postComment")
+    XF_PUSH_URLComponent_Fast(@"bdj://essence/post/postComment")
 }
 @end
 ```
@@ -91,7 +91,7 @@ XF_AutoAssemblyModule_Fast
 // 跳转组件
 - (void)transition2PostPictureBrowse
 {
-    XF_Present_URLComponent_Fast(@"BDJ://essence/post/postPictureBrowse")
+    XF_Present_URLComponent_Fast(@"bdj://essence/post/postPictureBrowse")
 }
 @end
 ```
@@ -108,7 +108,7 @@ XF_AutoAssemblyModule_Fast
 - (void)transition2Publish
 {
     // 自定义跳转 （Publish组件为控制器）
-   [self.uiBus openURL:@"BDJ://indexTab/publish" withTransitionBlock:^(__kindof UIViewController *thisInterface, __kindof UIViewController *nextInterface, TransitionCompletionBlock completionBlock) {
+   [self.uiBus openURL:@"bdj://indexTab/publish" withTransitionBlock:^(__kindof UIViewController *thisInterface, __kindof UIViewController *nextInterface, TransitionCompletionBlock completionBlock) {
        // 使用不带动画的方式
        [thisInterface presentViewController:nextInterface animated:NO completion:completionBlock];
    } customCode:nil];
@@ -132,7 +132,7 @@ XF_AutoAssemblyModule_Fast
         switch (target.tag) {
             case BDJPublishTypeWords:
             // 使用Present方式
-                XF_PresentFromMVx_URLComponent_Fast(@"BDJ://indexTab/publish/publishContent")
+                XF_PresentFromMVx_URLComponent_Fast(@"bdj://indexTab/publish/publishContent")
                 break;
             default:
                 break;
