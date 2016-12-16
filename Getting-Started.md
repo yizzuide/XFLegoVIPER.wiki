@@ -20,6 +20,13 @@ XFLegoVIPER is based on a modular, and partially support URL route architecture,
   每一个类都应该有前辍名和后辍，如：在VIPER模块里BDJLoginRouting、BDJLoginPresenter的前缀为BDJ，后辍名为分别为Routing、Presenter，在MVx里BDJLoginViewController的前缀是BDJ，后辍名是ViewController。
 
   在使用乐高作为项目的驱动引擎时，类前辍不可以省略，这也使用OC编程的好的风格。后辍名诸如Activity、Routing、Presenter是VIPER模块对各层的称名，以方便内部解析引擎对当前模块的自动构建，在MVx里控制器必需以ViewController作为后辍名，这样框架才能把它归为组件类型。
+  
+* ##### 模块化与组件化
+	
+	模块化是把项目功能划分出一个个模块，想要解决模块之间的耦合就要通过组件化方式，以组件的方式把一个一个模块隔离开来。
+	
+	一个模块可以是一个组件，一个控制器也是一个组件，对于组件来说一个可插件的东西就是组件，而这个插件的丢失不会影响整个系统的运行。乐高提供VIPER模块化用来细分功能代码，同时提供了组件化用来串起VIPER模块和旧项目的控制器，以统一跳转的API来处理不同的组件。
+	
 
 * ##### VIPER模块的必要组成部分
 
@@ -211,4 +218,8 @@ XF_AutoAssemblyModule_Fast
 	return YES;
 }
 ```
+
+#### 框架详细文档
+[点我查看文档首页](https://github.com/yizzuide/XFLegoVIPER/wiki)
+
 
