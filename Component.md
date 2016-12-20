@@ -1,4 +1,4 @@
-In this section, we will have much stuff to talk you that include URL Component, URL Route, parameter transmission and mix ViewController together. That all components to UI Bus.
+In this section, we will have much stuff to talk you that include URL Component, URL Route, parameter transmission and mix Controller component together. 
 
 ## 组件注册
 组件注册用于使用URL组件跳转方式来做界面跳转（乐高的模块跳转），这是乐高基于当前移动流行的组件开发的一种实现方式，同时也是用来管理解决乐高模块耦合的一种方式，还有一大好处是可以使页面到页面的跳转更清晰，推荐大家使用！
@@ -116,30 +116,4 @@ XF_AutoAssemblyModule_Fast
 @end
 ```
 
-### 控制器到模块的跳转
-如果想从旧项目的页面跳转到使用乐高写的新页面，可以使用`XFUIBus`头文件里提供的宏：
-
-```objc
-#import "BDJPublishViewController.h"
-#import "XFUIBus.h" // 导入头文件
-
-@implementation BDJPublishViewController
-// 点击功能按钮时
-- (void)doFunAction:(UIButton *)target
-{
-    // 先显示退出动画
-    [self cancelWithCompletionBlock:^{
-        switch (target.tag) {
-            case BDJPublishTypeWords:
-            // 使用Present方式
-                XF_PresentFromMVx_URLComponent_Fast(@"bdj://indexTab/publish/publishContent")
-                break;
-            default:
-                break;
-        }
-        [self dismissViewControllerAnimated:NO completion:nil];
-    }];
-}
-@end
-```
 
