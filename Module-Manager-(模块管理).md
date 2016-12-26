@@ -53,7 +53,7 @@ The class `XFRoutingLinkManager` manager the relationships between the modules.
 ```objc
 #import "BDJPostPictureView.h"
 #import "UIView+XFLego.h" // 导入分类头文件
-#import "BDJPostEventHandlerPort.h" // 这个和Activity一样的事件层接口
+#import "BDJPostEventHandlerPort.h" // 事件层接口
 
 // 定义访问真实事件层接口的宏（注意：宏XFConvertPresenterToType是框架定义的，它会把self.eventHandler转成相应接口类型，这里是BDJPostEventHandlerPort）
 #define EventHandler XFConvertPresenterToType(id<BDJPostEventHandlerPort>)
