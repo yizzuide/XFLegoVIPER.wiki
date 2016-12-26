@@ -16,7 +16,7 @@ The class `XFRoutingLinkManager` manager the relationships between the modules.
     // 使用自定义类封装注册APP的所有URL
     [BDJAppURLRegister urlRegister];
     // 显示URL根组件到主窗口
-    XF_ShowURLComponent2Window_Fast(@"BDJ://indexTab")
+    XF_ShowURLComponent2Window_Fast(@"bdj://indexTab")
     return YES;
 }
 ```
